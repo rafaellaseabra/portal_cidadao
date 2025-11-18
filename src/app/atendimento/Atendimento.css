@@ -1,0 +1,175 @@
+section {
+    background-color:  #3a75c1;
+    background-image: linear-gradient(180deg, #d8eaff 0%, #b8d9ff 100%); 
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header{
+    background-color: white;
+}
+
+.menu{
+    color: black;
+    display: flex;
+    align-items: center;
+    padding: 5px ;
+    justify-content: space-between;
+}
+.logo-titulo{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.img{
+    width: 80px;
+    border-radius: 50%;
+
+}
+.Titulo{
+    color: black;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.btn1{
+    background-color:#3D568F ;
+    color: white;
+    padding:10px 30px;
+    border-radius: 5px;
+}
+.btn1:hover{
+    opacity: 0.5;
+    background-color: #3D568F;
+   
+}
+
+.secoes{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+nav a {
+
+    color: black;
+    margin: 0 10px;
+    font-weight: bold;
+    transition: 0.3s;
+   
+}
+
+.um:hover, .dois:hover, .tres:hover {
+    opacity: 0.7;
+    background-color: #EAF3B2;
+    border: 20px;
+    padding: 8px;
+}
+.container-inputs{
+    justify-content: center;
+    width: 35%;
+    border-bottom: 3px solid #EAF3B2;
+}
+
+
+
+.caixa {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.titulo {
+    font-size: 2em;
+    color: #333;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.container {
+    background-color: #ffffff;
+    border-radius: 20px;
+    display: flex;
+    width: 90%;
+    max-width: 800px;
+    min-height: 400px;
+    align-items: center;
+    justify-content: center;
+   
+}
+
+
+.container img {
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+
+
+.form-column {
+    width: 55%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.form-card h2 {
+    font-size: 1.4em;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+
+.form-input, .form-select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 1em;
+    color: #555;
+    background-color: #f9f9f9;
+}
+
+.form-input::placeholder {
+    color: #6f6f6f;
+}
+
+.select {
+    position: relative;
+}
+
+.form-select {
+    background-repeat: no-repeat;
+
+    padding: 30px;
+}
+
+
+
+
+.submit-button {
+    background-color: #4a6c9e;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: 600;
+    transition: background-color 0.2s;
+    float: right; 
+}
+
+.submit-button:hover {
+    background-color: #3a547a;
+}
+
